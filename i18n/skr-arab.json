@@ -1,0 +1,35 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"pgftikz-desc": "وکی وچ PGF/TikZ گراف رینڈر کرو",
+	"pgftikz-error-title": "PGFTikZ تجزیہ کار غلطی:",
+	"pgftikz-error-emptyinput": "خالی ان پٹ۔",
+	"pgftikz-error-imagelineparse": "تصویر سطر تجزیہ کائنی تھی سڳی، کجھ ایہو جیہاں متوقع ہئی ([[File:Image filename.ext|file link]])۔",
+	"pgftikz-error-apigetpagecontent": "موازنہ واسطے تصویر صفحے دا مواد کائنی مل سڳیا۔",
+	"pgftikz-error-apiedit": "فائل وکی صفحہ کائنی تازہ کیتا ونڄ سڳیا۔",
+	"pgftikz-error-apidelete": "جھلک وکی صفحہ کائنی مٹایا ونڄ سڳیا۔",
+	"pgftikz-error-nonpgffile": "موجودہ فائل PGF/TikZ توں بݨی کائنی، اتے کائنی لکھیا ویندا۔",
+	"pgftikz-error-preambleparse": "LaTeX تمہید تجزیہ وچ غلطی۔",
+	"pgftikz-error-tmpdircreate": "عارضی فولڈر بݨاوݨ وچ غلطی۔",
+	"pgftikz-error-texfilecreate": "LaTeX ماخذ فائل بݨاوݨ وچ غلطی۔",
+	"pgftikz-error-latexnoout": "LaTeX چلاوݨ وچ غلطی (کوئی آؤٹ پٹ کائنی، کیا latex موجود ہے؟)۔",
+	"pgftikz-error-latexcompil": "LaTeX چلاوݨ وچ غلطی (کمپائل غلطی)۔",
+	"pgftikz-error-dvipsnoout": "dvips چلاوݨ وچ غلطی (کوئی آؤٹ پٹ کائنی، کیا dvips موجود ہے؟)۔",
+	"pgftikz-error-dvipscompil": "dvips چلاوݨ وچ غلطی (رن ٹائم غلطی)۔",
+	"pgftikz-error-epstoolnoout": "epstool چلاوݨ وچ غلطی (کوئی آؤٹ پٹ کائنی، کیا epstool موجود ہے؟)۔",
+	"pgftikz-error-epstoolrun": "epstool چلاوݨ وچ غلطی (رن ٹائم غلطی)۔",
+	"pgftikz-error-convertnoout": "convert چلاوݨ وچ غلطی (کوئی آؤٹ پٹ کائنی، کیا convert موجود ہے؟)۔",
+	"pgftikz-error-convertrun": "convert چلاوݨ وچ غلطی (رن ٹائم)۔",
+	"pgftikz-error-ghostscriptnoout": "ghostscript چلاوݨ وچ غلطی (کوئی آؤٹ پٹ کائنی، کیا gs موجود ہے؟)۔",
+	"pgftikz-error-ghostscriptrun": "ghostscript چلاوݨ وچ غلطی (رن ٹائم)۔",
+	"pgftikz-error-uploadlocal_error_empty": "چاڑھݨ دوران غلطی (خالی فائل)۔",
+	"pgftikz-error-uploadlocal_error_missing": "چاڑھݨ دوران غلطی (فائل قسم غائب)۔",
+	"pgftikz-error-uploadlocal_error_badtype": "چاڑھݨ دوران غلطی (غلط فائل قسم)۔",
+	"pgftikz-error-uploadlocal_error_tooshort": "چاڑھݨ دوران غلطی (فائل ناں ٻہوں چھوٹا)۔",
+	"pgftikz-error-uploadlocal_error_illegal": "چاڑھݨ دوران غلطی (ناجائز فائل ناں)۔",
+	"pgftikz-error-uploadlocal_error_verify": "چاڑھݨ دوران غلطی (تصدیق غلطی): $1",
+	"pgftikz-error-uploadlocal_error_unknown": "چاڑھݨ دوران غلطی (نامعلوم غلطی)۔"
+}
